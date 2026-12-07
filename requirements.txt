@@ -1,0 +1,8 @@
+langchain>=1.0
+langchain-openai
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+python-dotenv
+# Para usar un modelo local con Ollama (modo hospital):
+# langchain-ollama

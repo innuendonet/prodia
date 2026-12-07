@@ -1,0 +1,6 @@
+.env
+.venv/
+urp/
+__pycache__/
+logs/
+reportes/
